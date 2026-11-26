@@ -1,0 +1,1 @@
+{"description":"THE WORLD, Thursday 26 November 2026: one image summing up the day's world news","license":"MIT","main":"main.ts","name":"news-image-20261126-entry","scripts":{"build":"node main.ts","start":"node main.ts"},"type":"module","version":"1.0.0"}
